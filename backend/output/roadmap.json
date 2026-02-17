@@ -1,0 +1,1254 @@
+{
+  "quarters": [
+    "Q1.27",
+    "Q2.27",
+    "Q3.26",
+    "Q4.26",
+    "Не определён"
+  ],
+  "themes": [
+    {
+      "code": "T71_COREBU-294",
+      "name": "Повышение конверсии и улучшение клиентского опыта",
+      "signal": "green",
+      "groups": [
+        {
+          "code": "T71_COREBU-297",
+          "name": "Online консультации и активные продажи",
+          "signal": "red",
+          "capabilities": [
+            {
+              "code": "T71_COREBU-298",
+              "name": "Консультация с использованием перс профиля клиента",
+              "status": "Закрыт",
+              "signal": "red",
+              "quarters": [
+                "Не определён"
+              ]
+            },
+            {
+              "code": "T71_COREBU-299",
+              "name": "Обогащение профиля клиента силами продавцов в процессе консультаций",
+              "status": "Закрыт",
+              "signal": "red",
+              "quarters": [
+                "Не определён"
+              ]
+            }
+          ]
+        },
+        {
+          "code": "T71_COREBU-300",
+          "name": "Модуль продаж",
+          "signal": "green",
+          "capabilities": [
+            {
+              "code": "T71_COREBU-301",
+              "name": "Оплата в МРМП касанием карты (SoftPos)",
+              "status": "Открыт",
+              "signal": "green",
+              "quarters": [
+                "Q3.26",
+                "Q4.26"
+              ]
+            },
+            {
+              "code": "T71_COREBU-302",
+              "name": "Мобильная касса с полным функционалом продаж",
+              "status": "Открыт",
+              "signal": "yellow",
+              "quarters": [
+                "Q3.26",
+                "Q4.26",
+                "Q1.27"
+              ]
+            }
+          ]
+        },
+        {
+          "code": "T71_COREBU-303",
+          "name": "Online витрина",
+          "signal": "green",
+          "capabilities": [
+            {
+              "code": "T71_COREBU-307",
+              "name": "Увеличение частоты обновления информации по товарам и ценам",
+              "status": "Открыт",
+              "signal": "green",
+              "quarters": [
+                "Не определён"
+              ]
+            }
+          ]
+        },
+        {
+          "code": "T71_COREBU-304",
+          "name": "Look зона",
+          "signal": "green",
+          "capabilities": [
+            {
+              "code": "T71_COREBU-305",
+              "name": "Подбор комплекта как на фото модели",
+              "status": "Открыт",
+              "signal": "default",
+              "quarters": [
+                "Не определён"
+              ]
+            },
+            {
+              "code": "T71_COREBU-306",
+              "name": "Создание комплектов за счет ML",
+              "status": "Открыт",
+              "signal": "default",
+              "quarters": [
+                "Не определён"
+              ]
+            }
+          ]
+        },
+        {
+          "code": "T71_COREBU-308",
+          "name": "Оплата",
+          "signal": "green",
+          "capabilities": [
+            {
+              "code": "T71_COREBU-309",
+              "name": "Уметь оплачивать несколько заказов одним платежом",
+              "status": "Открыт",
+              "signal": "green",
+              "quarters": [
+                "Q4.26",
+                "Q1.27"
+              ]
+            },
+            {
+              "code": "T71_COREBU-310",
+              "name": "Оплата без ввода реквизитов средств платежа",
+              "status": "Открыт",
+              "signal": "green",
+              "quarters": [
+                "Q3.26",
+                "Q4.26",
+                "Q1.27"
+              ]
+            },
+            {
+              "code": "T71_COREBU-311",
+              "name": "Переход на двухстадийную оплату",
+              "status": "Открыт",
+              "signal": "green",
+              "quarters": [
+                "Не определён"
+              ]
+            }
+          ]
+        },
+        {
+          "code": "T71_COREBU-314",
+          "name": "Рекомендации клиенту при выборе размера",
+          "signal": "green",
+          "capabilities": [
+            {
+              "code": "T71_COREBU-315",
+              "name": "Маломерит большемерит",
+              "status": "Закрыт",
+              "signal": "red",
+              "quarters": [
+                "Не определён"
+              ]
+            },
+            {
+              "code": "T71_COREBU-316",
+              "name": "Выбор размера на основе истории и профиля клиента",
+              "status": "Открыт",
+              "signal": "yellow",
+              "quarters": [
+                "Q3.26"
+              ]
+            }
+          ]
+        },
+        {
+          "code": "T71_COREBU-317",
+          "name": "UGC - информация о товаре",
+          "signal": "green",
+          "capabilities": [
+            {
+              "code": "T71_COREBU-318",
+              "name": "Сбор фотоконтента и видеоконтента",
+              "status": "Открыт",
+              "signal": "green",
+              "quarters": [
+                "Q3.26",
+                "Q4.26",
+                "Q1.27",
+                "Q2.27"
+              ]
+            }
+          ]
+        },
+        {
+          "code": "T71_COREBU-319",
+          "name": "Корзина / оформление заказа",
+          "signal": "green",
+          "capabilities": [
+            {
+              "code": "T71_COREBU-320",
+              "name": "Индикатор в корзине сколько осталось до бесплатной доставки",
+              "status": "Открыт",
+              "signal": "green",
+              "quarters": [
+                "Q4.26"
+              ]
+            },
+            {
+              "code": "T71_COREBU-321",
+              "name": "Стимулирующие механики на странице \"Спасибо\"",
+              "status": "Открыт",
+              "signal": "green",
+              "quarters": [
+                "Q4.26",
+                "Q1.27"
+              ]
+            }
+          ]
+        },
+        {
+          "code": "T71_COREBU-322",
+          "name": "Создание конкурентного формата визуального контента",
+          "signal": "green",
+          "capabilities": [
+            {
+              "code": "T71_COREBU-323",
+              "name": "Вывод дифферецирующих параметров товара на фото товара",
+              "status": "Открыт",
+              "signal": "green",
+              "quarters": [
+                "Не определён"
+              ]
+            },
+            {
+              "code": "T71_COREBU-324",
+              "name": "BPM по созданию контента",
+              "status": "Открыт",
+              "signal": "green",
+              "quarters": [
+                "Q3.26",
+                "Q4.26",
+                "Q1.27",
+                "Q2.27"
+              ]
+            }
+          ]
+        },
+        {
+          "code": "T71_COREBU-325",
+          "name": "Уникальный сервис для клиента в зависимости от его покупательского поведения (Scoring Matrix)",
+          "signal": "green",
+          "capabilities": [
+            {
+              "code": "T71_COREBU-326",
+              "name": "Требование предоплаты",
+              "status": "Открыт",
+              "signal": "green",
+              "quarters": [
+                "Q4.26"
+              ]
+            },
+            {
+              "code": "T71_COREBU-327",
+              "name": "Скидки и пороги на сервисы (доставка, сборка, самовывоз и т.д.) + Управление редактированием заказа, способами возврата",
+              "status": "Открыт",
+              "signal": "green",
+              "quarters": [
+                "Q3.26"
+              ]
+            },
+            {
+              "code": "T71_COREBU-328",
+              "name": "Сроки хранения",
+              "status": "Открыт",
+              "signal": "green",
+              "quarters": [
+                "Не определён"
+              ]
+            },
+            {
+              "code": "T71_COREBU-329",
+              "name": "Борьба с фродом",
+              "status": "Открыт",
+              "signal": "green",
+              "quarters": [
+                "Q3.26"
+              ]
+            }
+          ]
+        },
+        {
+          "code": "T71_COREBU-330",
+          "name": "Редактирование заказа клиентом в личном кабинете онлайн витрин",
+          "signal": "green",
+          "capabilities": [
+            {
+              "code": "T71_COREBU-331",
+              "name": "Изменение состава заказа",
+              "status": "Открыт",
+              "signal": "green",
+              "quarters": [
+                "Q3.26",
+                "Q4.26",
+                "Q1.27"
+              ]
+            },
+            {
+              "code": "T71_COREBU-332",
+              "name": "Изменение нетоварной части заказа",
+              "status": "Открыт",
+              "signal": "green",
+              "quarters": [
+                "Q3.26",
+                "Q4.26",
+                "Q1.27"
+              ]
+            }
+          ]
+        },
+        {
+          "code": "T71_COREBU-333",
+          "name": "Простой для клиента возврат",
+          "signal": "green",
+          "capabilities": [
+            {
+              "code": "T71_COREBU-334",
+              "name": "Единое окно возврата в РМ",
+              "status": "Открыт",
+              "signal": "green",
+              "quarters": [
+                "Q3.26",
+                "Q4.26",
+                "Q1.27"
+              ]
+            },
+            {
+              "code": "T71_COREBU-335",
+              "name": "Обеспечение клиентов удобным возвратом через курьера/ПВЗ в зависимости от стоимости товара, категории, типа клиента",
+              "status": "Открыт",
+              "signal": "green",
+              "quarters": [
+                "Q3.26",
+                "Q4.26"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "T71_COREBU-336",
+      "name": "Новые возможности в Маркетплейс SM",
+      "signal": "yellow",
+      "groups": [
+        {
+          "code": "T71_COREBU-336",
+          "name": "Новые возможности в Маркетплейс SM",
+          "signal": "yellow",
+          "capabilities": [
+            {
+              "code": "T71_COREBU-337",
+              "name": "Контроль Price Index мерчатов: скидки бонусами КП, дотации цен, управление через ЛК мерчанта",
+              "status": "Открыт",
+              "signal": "green",
+              "quarters": [
+                "Q3.26",
+                "Q1.27"
+              ]
+            },
+            {
+              "code": "T71_COREBU-338",
+              "name": "Кроссбордер - продажи",
+              "status": "Открыт",
+              "signal": "green",
+              "quarters": [
+                "Q4.26",
+                "Q1.27",
+                "Q2.27"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "T71_COREBU-339",
+      "name": "Продажи клиентам - юридическим лицам",
+      "signal": "green",
+      "groups": [
+        {
+          "code": "T71_COREBU-340",
+          "name": "Оформление сделки с условиями аналогичными омни сделки для физ лиц",
+          "signal": "green",
+          "capabilities": [
+            {
+              "code": "T71_COREBU-341",
+              "name": "В розничном магазине",
+              "status": "Открыт",
+              "signal": "green",
+              "quarters": [
+                "Q3.26"
+              ]
+            },
+            {
+              "code": "T71_COREBU-342",
+              "name": "На онлайн фронтах",
+              "status": "Открыт",
+              "signal": "green",
+              "quarters": [
+                "Q3.26",
+                "Q4.26",
+                "Q1.27"
+              ]
+            }
+          ]
+        },
+        {
+          "code": "T71_COREBU-343",
+          "name": "Включение сделок с юрлицами в общий процесс работы с омни сделками",
+          "signal": "green",
+          "capabilities": [
+            {
+              "code": "T71_COREBU-344",
+              "name": "Работа контакт-центра",
+              "status": "Открыт",
+              "signal": "green",
+              "quarters": [
+                "Не определён"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "T71_COREBU-345",
+      "name": "Маркетинг / трафик / клиентская база",
+      "signal": "green",
+      "groups": [
+        {
+          "code": "T71_COREBU-346",
+          "name": "Выгоды для клиента: предложения, информирование, удобство получения",
+          "signal": "green",
+          "capabilities": [
+            {
+              "code": "T71_COREBU-362",
+              "name": "Вовлечение покупателей на внешних МП в программу лояльности СМ или бренда - вкладыши товара по FBS. QR-коды со скидками на покупку в МП СМ и пр.",
+              "status": "Закрыт",
+              "signal": "green",
+              "quarters": [
+                "Не определён"
+              ]
+            },
+            {
+              "code": "T71_COREBU-363",
+              "name": "Интеграция всех персональных оферов в раздел \"Акции\" в МП",
+              "status": "Открыт",
+              "signal": "green",
+              "quarters": [
+                "Q1.27"
+              ]
+            },
+            {
+              "code": "T71_COREBU-364",
+              "name": "Интеграция КП с внешними партнерами",
+              "status": "Открыт",
+              "signal": "green",
+              "quarters": [
+                "Q3.26"
+              ]
+            }
+          ]
+        },
+        {
+          "code": "T71_COREBU-347",
+          "name": "Развитие новых промомеханик",
+          "signal": "green",
+          "capabilities": [
+            {
+              "code": "T71_COREBU-348",
+              "name": "Промокоды на бонусы для партнерских промо и спортивных мероприятий",
+              "status": "Открыт",
+              "signal": "green",
+              "quarters": [
+                "Не определён"
+              ]
+            },
+            {
+              "code": "T71_COREBU-349",
+              "name": "Активация промокодов по кнопке/ссылке из CRM коммуникаций, для авторизованных клиентов",
+              "status": "Открыт",
+              "signal": "green",
+              "quarters": [
+                "Q3.26",
+                "Q1.27",
+                "Q2.27"
+              ]
+            }
+          ]
+        },
+        {
+          "code": "T71_COREBU-350",
+          "name": "Триггерные механики, связанные с детьми",
+          "signal": "green",
+          "capabilities": [
+            {
+              "code": "T71_COREBU-351",
+              "name": "Добавлен ребенок",
+              "status": "Открыт",
+              "signal": "green",
+              "quarters": [
+                "Q3.26"
+              ]
+            },
+            {
+              "code": "T71_COREBU-352",
+              "name": "ДР ребенка",
+              "status": "Открыт",
+              "signal": "green",
+              "quarters": [
+                "Q3.26"
+              ]
+            },
+            {
+              "code": "T71_COREBU-353",
+              "name": "Обновлен рост / размер",
+              "status": "Открыт",
+              "signal": "green",
+              "quarters": [
+                "Не определён"
+              ]
+            }
+          ]
+        },
+        {
+          "code": "T71_COREBU-354",
+          "name": "Выгоды в письмах и рассылках CRM",
+          "signal": "green",
+          "capabilities": [
+            {
+              "code": "T71_COREBU-355",
+              "name": "Блок про персональные скидки",
+              "status": "Открыт",
+              "signal": "green",
+              "quarters": [
+                "Q3.26",
+                "Q4.26"
+              ]
+            },
+            {
+              "code": "T71_COREBU-356",
+              "name": "Блок рекомендаций",
+              "status": "Открыт",
+              "signal": "green",
+              "quarters": [
+                "Q3.26",
+                "Q4.26",
+                "Q1.27",
+                "Q2.27"
+              ]
+            }
+          ]
+        },
+        {
+          "code": "T71_COREBU-357",
+          "name": "Визуализация и приоритезация персональных офферов (CRM и персональных скидок) для клиента во всех точках контакта",
+          "signal": "green",
+          "capabilities": [
+            {
+              "code": "T71_COREBU-358",
+              "name": "МП",
+              "status": "Закрыт",
+              "signal": "green",
+              "quarters": [
+                "Не определён"
+              ]
+            },
+            {
+              "code": "T71_COREBU-359",
+              "name": "МРМП",
+              "status": "Открыт",
+              "signal": "green",
+              "quarters": [
+                "Q1.27"
+              ]
+            },
+            {
+              "code": "T71_COREBU-360",
+              "name": "Сайт",
+              "status": "Открыт",
+              "signal": "green",
+              "quarters": [
+                "Не определён"
+              ]
+            },
+            {
+              "code": "T71_COREBU-361",
+              "name": "КЦ",
+              "status": "Открыт",
+              "signal": "green",
+              "quarters": [
+                "Не определён"
+              ]
+            }
+          ]
+        },
+        {
+          "code": "T71_COREBU-365",
+          "name": "Развитие клубной программы",
+          "signal": "green",
+          "capabilities": [
+            {
+              "code": "T71_COREBU-366",
+              "name": "Новые условия для бывших сотрудников",
+              "status": "Открыт",
+              "signal": "green",
+              "quarters": [
+                "Q4.26"
+              ]
+            },
+            {
+              "code": "T71_COREBU-367",
+              "name": "Платная подписка с бонусами (пилот)",
+              "status": "Открыт",
+              "signal": "green",
+              "quarters": [
+                "Q4.26"
+              ]
+            },
+            {
+              "code": "T71_COREBU-368",
+              "name": "Отображение выгоды от участия в КП в чеке и на фронтах",
+              "status": "Открыт",
+              "signal": "green",
+              "quarters": [
+                "Q3.26",
+                "Q4.26"
+              ]
+            },
+            {
+              "code": "T71_COREBU-369",
+              "name": "Семейный аккаунт",
+              "status": "Открыт",
+              "signal": "green",
+              "quarters": [
+                "Q3.26",
+                "Q4.26"
+              ]
+            }
+          ]
+        },
+        {
+          "code": "T71_COREBU-370",
+          "name": "Программа лояльности \"СМ PRO\" для тренеров и спортсменов",
+          "signal": "green",
+          "capabilities": [
+            {
+              "code": "T71_COREBU-371",
+              "name": "Спортсмены без тренера",
+              "status": "Открыт",
+              "signal": "green",
+              "quarters": [
+                "Q3.26"
+              ]
+            }
+          ]
+        },
+        {
+          "code": "T71_COREBU-372",
+          "name": "Аналитика по рекламным компаниям",
+          "signal": "green",
+          "capabilities": [
+            {
+              "code": "T71_COREBU-385",
+              "name": "Процесс поддержки планирования маркетингового календаря с оценкой эффектов и затрат",
+              "status": "Открыт",
+              "signal": "green",
+              "quarters": [
+                "Q1.27"
+              ]
+            }
+          ]
+        },
+        {
+          "code": "T71_COREBU-373",
+          "name": "Расчет инкрементального влияния РК/промо на основные метрики",
+          "signal": "green",
+          "capabilities": [
+            {
+              "code": "T71_COREBU-374",
+              "name": "Трафик",
+              "status": "Открыт",
+              "signal": "default",
+              "quarters": [
+                "Не определён"
+              ]
+            },
+            {
+              "code": "T71_COREBU-375",
+              "name": "Покупатели",
+              "status": "Открыт",
+              "signal": "default",
+              "quarters": [
+                "Не определён"
+              ]
+            },
+            {
+              "code": "T71_COREBU-376",
+              "name": "Активная база",
+              "status": "Открыт",
+              "signal": "default",
+              "quarters": [
+                "Не определён"
+              ]
+            }
+          ]
+        },
+        {
+          "code": "T71_COREBU-377",
+          "name": "Расчет вклада каждого канала",
+          "signal": "green",
+          "capabilities": [
+            {
+              "code": "T71_COREBU-378",
+              "name": "Трафик",
+              "status": "Открыт",
+              "signal": "default",
+              "quarters": [
+                "Не определён"
+              ]
+            },
+            {
+              "code": "T71_COREBU-379",
+              "name": "Покупатели",
+              "status": "Открыт",
+              "signal": "default",
+              "quarters": [
+                "Не определён"
+              ]
+            },
+            {
+              "code": "T71_COREBU-380",
+              "name": "Активная база",
+              "status": "Открыт",
+              "signal": "default",
+              "quarters": [
+                "Не определён"
+              ]
+            }
+          ]
+        },
+        {
+          "code": "T71_COREBU-381",
+          "name": "Аналитика по товарным категориям",
+          "signal": "green",
+          "capabilities": [
+            {
+              "code": "T71_COREBU-382",
+              "name": "Каналы",
+              "status": "Открыт",
+              "signal": "default",
+              "quarters": [
+                "Не определён"
+              ]
+            },
+            {
+              "code": "T71_COREBU-383",
+              "name": "Компания",
+              "status": "Открыт",
+              "signal": "default",
+              "quarters": [
+                "Не определён"
+              ]
+            },
+            {
+              "code": "T71_COREBU-384",
+              "name": "Объявления",
+              "status": "Открыт",
+              "signal": "default",
+              "quarters": [
+                "Не определён"
+              ]
+            }
+          ]
+        },
+        {
+          "code": "T71_COREBU-387",
+          "name": "Привлечение и удержание трафика",
+          "signal": "green",
+          "capabilities": [
+            {
+              "code": "T71_COREBU-391",
+              "name": "Привлечение оффлайн клиентов из розничных магазинов партнеров в тех же ТРЦ (через агрегаторов трафика либо прямое взаимодействие)",
+              "status": "Открыт",
+              "signal": "green",
+              "quarters": [
+                "Не определён"
+              ]
+            }
+          ]
+        },
+        {
+          "code": "T71_COREBU-388",
+          "name": "Механики на удержание и возврат",
+          "signal": "green",
+          "capabilities": [
+            {
+              "code": "T71_COREBU-389",
+              "name": "Возможность добавления комментариев и реакций к статьям",
+              "status": "Открыт",
+              "signal": "green",
+              "quarters": [
+                "Q1.27",
+                "Q2.27"
+              ]
+            },
+            {
+              "code": "T71_COREBU-390",
+              "name": "Авторизационные механики в Media",
+              "status": "Открыт",
+              "signal": "green",
+              "quarters": [
+                "Q1.27"
+              ]
+            }
+          ]
+        },
+        {
+          "code": "T71_COREBU-392",
+          "name": "Campaign management",
+          "signal": "green",
+          "capabilities": [
+            {
+              "code": "T71_COREBU-400",
+              "name": "Синхронизация наличия ассортимента на витринах продаж с содержанием коммуникации",
+              "status": "Открыт",
+              "signal": "green",
+              "quarters": [
+                "Q1.27",
+                "Q2.27"
+              ]
+            }
+          ]
+        },
+        {
+          "code": "T71_COREBU-393",
+          "name": "Более дешевые каналы коммуникаций с клиентом (Мессенджеры)",
+          "signal": "green",
+          "capabilities": [
+            {
+              "code": "T71_COREBU-394",
+              "name": "VK мессенджер",
+              "status": "Открыт",
+              "signal": "green",
+              "quarters": [
+                "Q1.27",
+                "Q2.27"
+              ]
+            },
+            {
+              "code": "T71_COREBU-395",
+              "name": "Кошелек",
+              "status": "Закрыт",
+              "signal": "red",
+              "quarters": [
+                "Не определён"
+              ]
+            },
+            {
+              "code": "T71_COREBU-396",
+              "name": "MAX",
+              "status": "Открыт",
+              "signal": "green",
+              "quarters": [
+                "Q4.26",
+                "Q1.27"
+              ]
+            },
+            {
+              "code": "T71_COREBU-397",
+              "name": "Другие",
+              "status": "Открыт",
+              "signal": "green",
+              "quarters": [
+                "Q3.26",
+                "Q4.26"
+              ]
+            }
+          ]
+        },
+        {
+          "code": "T71_COREBU-398",
+          "name": "\"Умный\" блок оперативного А/В тестирования",
+          "signal": "green",
+          "capabilities": [
+            {
+              "code": "T71_COREBU-399",
+              "name": "Возможность запустить внутри одной кампании несколько разных макетов/сообщений и в процессе работы кампании перенастроить отправку на тот вариант, который показывает лучшие метрики по OR, CR",
+              "status": "Открыт",
+              "signal": "green",
+              "quarters": [
+                "Q3.26",
+                "Q4.26"
+              ]
+            }
+          ]
+        },
+        {
+          "code": "T71_COREBU-345",
+          "name": "Маркетинг / трафик / клиентская база",
+          "signal": "green",
+          "capabilities": [
+            {
+              "code": "T71_COREBU-386",
+              "name": "Аналитика использования клиентом и его поведения на онлайн-витринах (замена Appsflyer)",
+              "status": "Открыт",
+              "signal": "green",
+              "quarters": [
+                "Q3.26",
+                "Q4.26"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "T71_COREBU-401",
+      "name": "Технологии и процессы",
+      "signal": "yellow",
+      "groups": [
+        {
+          "code": "T71_COREBU-402",
+          "name": "Цифровой двойник магазина",
+          "signal": "yellow",
+          "capabilities": [
+            {
+              "code": "T71_COREBU-406",
+              "name": "Видеоаналитика и AI (контроль очередей и трафика)",
+              "status": "Открыт",
+              "signal": "green",
+              "quarters": [
+                "Не определён"
+              ]
+            }
+          ]
+        },
+        {
+          "code": "T71_COREBU-403",
+          "name": "Управление магазином",
+          "signal": "green",
+          "capabilities": [
+            {
+              "code": "T71_COREBU-404",
+              "name": "Внедрение системы управления заданиями Intraday",
+              "status": "Открыт",
+              "signal": "green",
+              "quarters": [
+                "Не определён"
+              ]
+            },
+            {
+              "code": "T71_COREBU-405",
+              "name": "Система online управления магазином (АРМ Администратора/Начальника отдела)",
+              "status": "Открыт",
+              "signal": "green",
+              "quarters": [
+                "Не определён"
+              ]
+            }
+          ]
+        },
+        {
+          "code": "T71_COREBU-407",
+          "name": "Пульс магазина",
+          "signal": "yellow",
+          "capabilities": [
+            {
+              "code": "T71_COREBU-408",
+              "name": "Рейтинги магазинов",
+              "status": "Открыт",
+              "signal": "yellow",
+              "quarters": [
+                "Не определён"
+              ]
+            },
+            {
+              "code": "T71_COREBU-409",
+              "name": "Рейтинги сотрудников",
+              "status": "Открыт",
+              "signal": "yellow",
+              "quarters": [
+                "Не определён"
+              ]
+            },
+            {
+              "code": "T71_COREBU-410",
+              "name": "Мониторинг KPI",
+              "status": "Открыт",
+              "signal": "green",
+              "quarters": [
+                "Q4.26",
+                "Q1.27"
+              ]
+            },
+            {
+              "code": "T71_COREBU-411",
+              "name": "Калькулятор возможной з/п продавца",
+              "status": "Открыт",
+              "signal": "green",
+              "quarters": [
+                "Не определён"
+              ]
+            }
+          ]
+        },
+        {
+          "code": "T71_COREBU-413",
+          "name": "Мобильные рабочие места для выполнения регламентных операций",
+          "signal": "green",
+          "capabilities": [
+            {
+              "code": "T71_COREBU-414",
+              "name": "Приемка (включая приемку машины и разорванные короба, некондиция)",
+              "status": "Открыт",
+              "signal": "green",
+              "quarters": [
+                "Q3.26",
+                "Q4.26",
+                "Q1.27"
+              ]
+            },
+            {
+              "code": "T71_COREBU-415",
+              "name": "Конвейер приемки",
+              "status": "Открыт",
+              "signal": "green",
+              "quarters": [
+                "Q3.26",
+                "Q4.26"
+              ]
+            },
+            {
+              "code": "T71_COREBU-416",
+              "name": "Оформитель",
+              "status": "Открыт",
+              "signal": "green",
+              "quarters": [
+                "Не определён"
+              ]
+            },
+            {
+              "code": "T71_COREBU-417",
+              "name": "Товародвижение внутри магазина",
+              "status": "Открыт",
+              "signal": "green",
+              "quarters": [
+                "Q3.26",
+                "Q4.26",
+                "Q1.27"
+              ]
+            },
+            {
+              "code": "T71_COREBU-418",
+              "name": "Некондиция",
+              "status": "Открыт",
+              "signal": "green",
+              "quarters": [
+                "Не определён"
+              ]
+            },
+            {
+              "code": "T71_COREBU-419",
+              "name": "Отгрузка",
+              "status": "Открыт",
+              "signal": "green",
+              "quarters": [
+                "Q4.26",
+                "Q1.27"
+              ]
+            }
+          ]
+        },
+        {
+          "code": "T71_COREBU-420",
+          "name": "Снижение хрупкости и повышение устойчивости к сбоям",
+          "signal": "green",
+          "capabilities": [
+            {
+              "code": "T71_COREBU-421",
+              "name": "Автономная продажа КИЗ (без ЦОД)",
+              "status": "Открыт",
+              "signal": "green",
+              "quarters": [
+                "Q3.26",
+                "Q4.26"
+              ]
+            }
+          ]
+        },
+        {
+          "code": "T71_COREBU-423",
+          "name": "План исполнения сделки",
+          "signal": "green",
+          "capabilities": [
+            {
+              "code": "T71_COREBU-424",
+              "name": "Оперативное информирование и реакция на возникающие в процессе исполнения проблемы",
+              "status": "Открыт",
+              "signal": "green",
+              "quarters": [
+                "Q3.26"
+              ]
+            },
+            {
+              "code": "T71_COREBU-425",
+              "name": "Своевременное предоставление Клиенту информации по изменению сроков исполнения заказа",
+              "status": "Открыт",
+              "signal": "green",
+              "quarters": [
+                "Q3.26",
+                "Q4.26"
+              ]
+            }
+          ]
+        },
+        {
+          "code": "T71_COREBU-426",
+          "name": "Доступ к ПВЗ с возможностями примерки, частичной выдачи и бесшовного возврата",
+          "signal": "green",
+          "capabilities": [
+            {
+              "code": "T71_COREBU-427",
+              "name": "ПВЗ Яндекс - cobranding",
+              "status": "Открыт",
+              "signal": "green",
+              "quarters": [
+                "Не определён"
+              ]
+            }
+          ]
+        },
+        {
+          "code": "T71_COREBU-429",
+          "name": "Отгрузка Омни-заказов в магазины без доп. обработки складом",
+          "signal": "green",
+          "capabilities": [
+            {
+              "code": "T71_COREBU-430",
+              "name": "Отказ от лишней упаковки",
+              "status": "Закрыт",
+              "signal": "green",
+              "quarters": [
+                "Не определён"
+              ]
+            },
+            {
+              "code": "T71_COREBU-431",
+              "name": "Отказ от группировки по заказам внутри поставки",
+              "status": "Закрыт",
+              "signal": "green",
+              "quarters": [
+                "Не определён"
+              ]
+            }
+          ]
+        },
+        {
+          "code": "T71_COREBU-432",
+          "name": "Единая служба доставки",
+          "signal": "green",
+          "capabilities": [
+            {
+              "code": "T71_COREBU-433",
+              "name": "Предоставление клиенту товаров из разных источников единым заказом за счет консолидации товаров из опорных магазинов / склада через склад для доставки на адрес / ПВЗ и самовывоза",
+              "status": "Открыт",
+              "signal": "green",
+              "quarters": [
+                "Q4.26",
+                "Q1.27"
+              ]
+            },
+            {
+              "code": "T71_COREBU-434",
+              "name": "Анализ предложений КК и выбор оптимального исполнителя",
+              "status": "Открыт",
+              "signal": "green",
+              "quarters": [
+                "Q3.26",
+                "Q4.26"
+              ]
+            }
+          ]
+        },
+        {
+          "code": "T71_COREBU-401",
+          "name": "Технологии и процессы",
+          "signal": "yellow",
+          "capabilities": [
+            {
+              "code": "T71_COREBU-422",
+              "name": "Реорганизация технологических процессов малоформатных магазинов",
+              "status": "Закрыт",
+              "signal": "red",
+              "quarters": [
+                "Не определён"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "T71_COREBU-435",
+      "name": "Новые продукты, сервисы и способы взаимодействия с клиентом",
+      "signal": "green",
+      "groups": [
+        {
+          "code": "T71_COREBU-436",
+          "name": "Единая служба сервиса",
+          "signal": "green",
+          "capabilities": [
+            {
+              "code": "T71_COREBU-437",
+              "name": "Выездные сервисные услуги с заказом на онлайн фронтах",
+              "status": "Открыт",
+              "signal": "green",
+              "quarters": [
+                "Q3.26"
+              ]
+            },
+            {
+              "code": "T71_COREBU-438",
+              "name": "Запись на услуги в РМ через онлайн фронты",
+              "status": "Открыт",
+              "signal": "green",
+              "quarters": [
+                "Q3.26",
+                "Q4.26"
+              ]
+            },
+            {
+              "code": "T71_COREBU-439",
+              "name": "Товарные сервисы встроены в CJ клиента (поиск, листинг, каталог, карточки товара, чек-аут)",
+              "status": "Открыт",
+              "signal": "green",
+              "quarters": [
+                "Q3.26",
+                "Q4.26",
+                "Q1.27"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
